@@ -1,0 +1,5 @@
+botbuilder-core==4.14.0
+botbuilder-integration-aiohttp==4.14.0
+snowflake-connector-python==3.7.0
+python-dotenv==1.0.1
+gunicorn==21.2.0
